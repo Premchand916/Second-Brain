@@ -1,0 +1,4 @@
+interface:
+  display_name: "Evidence-Based Debugging"
+  short_description: "Investigate and fix bugs with evidence"
+  default_prompt: "Investigate this failure and verify the fix."

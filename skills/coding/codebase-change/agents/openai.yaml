@@ -1,0 +1,4 @@
+interface:
+  display_name: "Scoped Code Change"
+  short_description: "Make focused changes to existing code"
+  default_prompt: "Implement this code change and verify the result."
